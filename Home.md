@@ -1,5 +1,5 @@
-Welcome to the retracting-pupils wiki!
+Welcome to the retracting-pupils wiki!  
 
-CLI of __main__.py
-program API
-warnings
+CLI of __main__.py  
+program API  
+warnings  

@@ -4,7 +4,7 @@ The `api.py` gives a minmal interface, but if you want more control / you want t
 
 Warnings
 --------------
-Don't save the results to a `.jpg` `.jpeg` `.gif` or other lossy formats.  
-This program manipulates the image pixel by pixel, so a lossy compression will make it break spectacularly.  
-Use `.png` or `.bmp`.  
-(The \_\_main\_\_.py takes care of this, but it's *not* in the api)
+Don't save the manipulated results to a `.jpg` `.jpeg` `.gif` or other lossy formats.  
+This program manipulates the image pixel by pixel, so a lossy compression will make it break *spectacularly*.  
+Use `.png` or `.bmp` files instead.  
+(The \_\_main\_\_.py takes care of this, but it's *not* taken care of in the api)

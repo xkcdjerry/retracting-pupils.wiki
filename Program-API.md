@@ -2,23 +2,26 @@ image.py
 -------------
 ```
 class RGBImage:
-    def __init__(self,fname: str):
+    def __init__(self, fname: str):
         ..loads image fname..
 
-    def __setitem__(self,xy,val):
+    def __setitem__(self, xy, val):
         ..same as PIL.Image.Image.putpixel..
 
-    def __getitem__(self,xy):
+    def __getitem__(self, xy):
         ..same as PIL.Image.Image.getpixel..
 
-    def get(self,n):
+    def get(self, n):
         ..get the n th pixel, counting left to right and up to down..
 
-    def set(self,n,val):
+    def set(self, n, val):
         ..set the n th pixel to val, counting left to right and up to down..
 
-    def save(self,fname):
+    def save(self, fname):
         ..saves self to fname..
+
+    def resize(self, size):
+        ..resize self.img to size...
 
     @property
     def height(self):
